@@ -1,0 +1,52 @@
+name: 验证反馈 / Validation feedback
+description: 分享成功复核、误判或改进建议。Public summaries only, no private data.
+title: "[Validation] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这是公开讨论区。标题和正文均不要包含企业名称、私有数据、标识、内部指标或链接。不要附文件、截图或日志。
+        Public issue: no company names, private data, identifiers, confidential metrics, internal links or attachments. Check your title too.
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: 验证结果 / Outcome
+      options:
+        - 成功复核 / Confirmed
+        - 部分符合 / Partially confirmed
+        - 误判或错误 / Incorrect result
+        - 功能缺口或建议 / Gap or suggestion
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本与环境 / Version and environment
+      placeholder: v0.2.0-beta · Python 3.12 · CSV
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 场景与复现步骤 / Scenario and steps
+      description: 仅描述数据粒度及操作，优先使用公开案例。Describe grain and actions only; prefer the public demo.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 预期、实际与复核方法 / Expected, observed and how verified
+      description: 哪个判断有用或不准确？如何独立核实？What held up or failed? If untested, say so.
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: 希望如何改进？如何验收？ / Proposed change and acceptance check
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 公开范围 / Disclosure
+      options:
+        - label: 我已确认内容可公开，未附敏感信息或文件。I can publicly share this summary and have included no sensitive details or files.
+          required: true

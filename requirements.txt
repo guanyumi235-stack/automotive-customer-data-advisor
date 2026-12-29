@@ -1,0 +1,2 @@
+# Optional: XLSX only. CSV and the public example use the standard library.
+openpyxl>=3.1
