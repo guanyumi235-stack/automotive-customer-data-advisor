@@ -1,0 +1,37 @@
+name: 商业授权询问 / Licensing inquiry
+description: 仅限公开询问，不构成授权。Public inquiry only, not permission.
+title: "[Licensing] Request for follow-up"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        标题与内容公开。请保留默认标题，不写个人、公司或项目资料。提交后请等待书面授权。
+        Public issue. Keep the default title. No names, contacts, organizations or confidential details. Wait for written permission.
+  - type: dropdown
+    id: version
+    attributes:
+      label: 版本 / Version
+      options:
+        - v0.2.1-beta
+        - Other / 其他
+    validations:
+      required: true
+  - type: dropdown
+    id: purpose
+    attributes:
+      label: 用途 / Intended use
+      options:
+        - 企业评估或 POC / Evaluation or pilot
+        - 内部部署 / Internal deployment
+        - 商业服务或产品 / Commercial service or product
+        - 再分发 / Redistribution
+        - 其他 / Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: notice
+    attributes:
+      label: 确认 / Acknowledgement
+      options:
+        - label: 我理解此询问公开且不构成授权。This inquiry is public and is not permission.
+          required: true

@@ -5,7 +5,9 @@ argument-hint: '提供获准的数据字典或本地脱敏文件路径，可选�
 user-invocable: true
 ---
 
-# Automotive Customer Data Advisor｜汽车客户数据应用顾问 v0.2.0-beta
+# Automotive Customer Data Advisor｜汽车客户数据应用顾问 v0.2.1-beta
+
+使用前请阅读[许可](LICENSE)与[商业授权说明](COMMERCIAL.md)。个人独立非商业学习免费；企业测试、POC 及商业使用须事先获得书面授权。无需向对话提供授权文件或个人信息。
 
 默认围绕三个问题组织回答：现有数据能识别什么？哪些业务机会值得先验证？最少补什么能解锁下一步？把身份和电话作为评估条件，不将共有字段自动变成关联任务或转化率问题。先给不依赖跨系统身份的可行机会；用户明确选定单项后才进入 D3。
 

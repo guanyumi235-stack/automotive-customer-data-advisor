@@ -1,16 +1,57 @@
-MIT License
+ACDA Noncommercial Source-Available Share-Alike License 1.0
 
 Copyright (c) 2026 guanyumi235-stack
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Scope and earlier releases
+The Work means the original ACDA software, skill instructions, documentation
+and examples offered under this license, to the extent the copyright holder
+controls the relevant rights. Third-party materials, data, trademarks and
+dependencies remain subject to their own terms. This license does not
+withdraw or narrow any independent rights, including MIT permissions for
+v0.2.0-beta or material obtained under that license. Public source access
+does not make this an OSI open-source license.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Free noncommercial grant
+Subject to these terms, the copyright holder grants a worldwide, royalty-free,
+nonexclusive right to use, copy, study, modify and distribute the Work for
+noncommercial personal use, learning, teaching and research. Noncommercial
+means not directed toward commercial advantage or compensation and not an
+Enterprise Use under section 3. Employees may learn independently in their
+personal capacity, not on behalf of their employer. Private modifications
+within this grant do not have to be published.
+
+3. Separate written permission
+Commercial use and Enterprise Use require prior written authorization from
+the copyright holder. Enterprise Use includes use by or for a business in
+its operations, evaluation, internal testing, pilot, proof of concept,
+deployment or integration, even if free, internal or using public data.
+Commercial use includes paid consulting, client deliverables, resale and
+incorporation into a commercial product or hosted service. An inquiry,
+download or absence of a reply is not authorization. A separate written
+agreement controls only the uses and exceptions it expressly covers.
+
+4. Redistribution and source availability
+Distribution means providing a copy to another party. Include this entire
+license and all copyright and attribution notices with every distributed
+copy. Distribute the Work and modified versions only under these same terms,
+without further restrictions. Mark changes prominently with their dates.
+When distributing a modified version, publish its complete corresponding
+source at the same time, free of charge, without login, under this license.
+Provide the public URL with the copy and keep the source available while
+distributing it. Source means the preferred editable form of the covered
+version, including changed instructions, templates, code and scripts needed
+to build or run it. If you cannot lawfully publish it, do not distribute it.
+Private data, secrets, independent works and ordinary analysis outputs that
+do not reproduce protected portions of the Work are not corresponding source.
+This license never requires sharing customer records. These provisions do
+not limit rights granted to platform users by applicable hosting terms.
+
+5. Limits and termination
+All rights not expressly granted are reserved. Nothing here limits statutory
+exceptions or mandatory rights. Permissions under this license terminate
+automatically upon breach. No permission to imply endorsement is granted.
+
+6. Disclaimer, to the extent permitted by applicable law
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

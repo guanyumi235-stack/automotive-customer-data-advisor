@@ -1,5 +1,7 @@
 # 参与验证 / Field validation
 
+企业验证及商业用途请先阅读[授权说明](COMMERCIAL.md)，获得书面授权再测试。反馈不构成许可。Business evaluation and commercial use require prior written permission. Feedback is not a license.
+
 [提交验证反馈 / Open the validation form](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/issues/new?template=validation.yml) · [查看已有反馈 / Browse issues](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/issues)
 
 **一次有依据的成功复核和一次可复现的误判同样有用。** 本版尚未经过大规模企业私有数据验证。欢迎分享判断依据，无需贡献数据集。

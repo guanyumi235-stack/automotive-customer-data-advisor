@@ -1,5 +1,7 @@
 <h1 align="center">汽车客户数据应用顾问</h1>
-<p align="center"><strong>ACDA · v0.2.0-beta</strong> &nbsp; | &nbsp; Agent Skill &nbsp; | &nbsp; CSV · XLSX &nbsp; | &nbsp; <a href="LICENSE">MIT</a></p>
+<p align="center"><strong>ACDA · v0.2.1-beta</strong> &nbsp; | &nbsp; Agent Skill &nbsp; | &nbsp; CSV · XLSX &nbsp; | &nbsp; <a href="LICENSE">源码可见</a></p>
+
+> **试用前请注意：** 个人独立非商业学习免费。企业内部测试、免费 POC、部署及商业使用均需[事先书面授权](COMMERCIAL.md)。个人非商业修改不分发时无需公开；按非商业许可对外分发修改版，须保留署名、以相同条款公开完整对应源码。[v0.2.0-beta 仍适用 MIT](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/blob/v0.2.0-beta/LICENSE)。
 <p align="center"><a href="README.md">English</a> · <a href="#一分钟案例">一分钟案例</a> · <a href="#快速开始">快速开始</a> · <a href="docs/privacy.md">隐私说明</a></p>
 
 **在收集更多客户数据之前，先弄清楚现有数据能做什么。**
@@ -136,4 +138,4 @@ python -X utf8 scripts/profile.py examples/cn-l6/products.csv --key brand model 
 - 用获准使用的汽车评论验证标签提取，不把评论者默认当作已核实的车主。
 - 取得授权数据后，用带日期的购车记录和历史人车关系验证客户购车路径。
 
-[版本记录](CHANGELOG.md) · [提交验证反馈](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/issues/new?template=validation.yml) · 作者 [guanyumi235-stack](https://github.com/guanyumi235-stack) · [MIT 许可](LICENSE)。第三方来源材料遵循各自条款。
+[版本记录](CHANGELOG.md) · [提交验证反馈](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/issues/new?template=validation.yml) · 作者 [guanyumi235-stack](https://github.com/guanyumi235-stack) · [许可全文](LICENSE) · [商业授权与引用](COMMERCIAL.md)。第三方来源材料遵循各自条款。

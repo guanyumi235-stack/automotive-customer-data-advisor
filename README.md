@@ -1,5 +1,7 @@
 <h1 align="center">Automotive Customer Data Advisor</h1>
-<p align="center"><strong>ACDA · v0.2.0-beta</strong> &nbsp; | &nbsp; Agent Skill &nbsp; | &nbsp; CSV · XLSX &nbsp; | &nbsp; <a href="LICENSE">MIT</a></p>
+<p align="center"><strong>ACDA · v0.2.1-beta</strong> &nbsp; | &nbsp; Agent Skill &nbsp; | &nbsp; CSV · XLSX &nbsp; | &nbsp; <a href="LICENSE">Source-available</a></p>
+
+> **Before you try this version:** independent noncommercial study is free. Business use, even an internal evaluation or free POC, and commercial use require [prior written authorization](COMMERCIAL.md). Private edits may stay private. If you distribute modifications under the noncommercial license, publish their complete corresponding source under the same terms and retain notices. [v0.2.0-beta remains MIT](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/blob/v0.2.0-beta/LICENSE).
 <p align="center"><a href="README.zh-CN.md">简体中文</a> · <a href="#one-minute-case">One-minute case</a> · <a href="#quick-start">Quick start</a> · <a href="docs/privacy.md">Privacy</a></p>
 
 **Before collecting more customer data, find out what you can do with the data you already have.**
@@ -136,4 +138,4 @@ This preview has been tested on public automotive product and market data, not c
 - Test tag extraction on permitted automotive reviews without assuming the reviewer is a verified owner.
 - Validate customer journeys against authorized, dated purchase and ownership records when available.
 
-[Release notes](CHANGELOG.md) · [Share validation feedback](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/issues/new?template=validation.yml) · Author [guanyumi235-stack](https://github.com/guanyumi235-stack) · [MIT License](LICENSE). Third-party materials retain their own terms.
+[Release notes](CHANGELOG.md) · [Share validation feedback](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/issues/new?template=validation.yml) · Author [guanyumi235-stack](https://github.com/guanyumi235-stack) · [License](LICENSE) · [Commercial use & citation](COMMERCIAL.md). Third-party materials retain their own terms.

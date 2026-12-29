@@ -1,8 +1,13 @@
 # Changelog
 
-## v0.2.0-beta — release candidate, 2026-12-29
+## v0.2.1-beta — Licensing & Commercial Use Policy Update, 2026-12-29
 
-- Added the [MIT license](LICENSE) and separate paths for chat-only review, VS Code skill installation and local file checks.
+- Source-available [noncommercial license](LICENSE) and [commercial permission process](COMMERCIAL.md), including enterprise pilots. Distributed noncommercial modifications must include source access on the same terms.
+- Licensing and documentation only. No change to analytics or datasets. Earlier MIT rights are unaffected. 本次只调整授权与说明，旧版 MIT 权利不变。
+
+## v0.2.0-beta — MIT, 2026-12-29
+
+- Added the [MIT license](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/blob/v0.2.0-beta/LICENSE) and separate paths for chat-only review, VS Code skill installation and local file checks.
 
 - Replaced the product-first walkthrough with a dictionary-only case covering anonymous sessions, CRM leads and ERP orders. Kept Li L6 as an optional technical check. No simulated customer records or measured conversion claims.
 
