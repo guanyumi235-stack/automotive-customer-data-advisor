@@ -22,7 +22,7 @@ body:
     id: version
     attributes:
       label: 版本与环境 / Version and environment
-      placeholder: v0.2.1-beta · Python 3.12 · CSV
+      placeholder: v0.3.0-beta · Python 3.12 · CSV
     validations:
       required: true
   - type: textarea

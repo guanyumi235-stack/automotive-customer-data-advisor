@@ -1,8 +1,8 @@
 # ACDA 使用与商业授权 / Licensing guide
 
-适用版本：v0.2.1-beta。以下为使用说明，完整条款见 [License](LICENSE)。本项目源码可见，不是 OSI 开源许可。**旧版 [v0.2.0-beta](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/tree/v0.2.0-beta) 仍按 MIT 授权**；本次变更不限制按 MIT 独立取得的材料，也没有为旧版代码增加追溯性限制。
+适用版本：v0.3.0-beta。沿用 v0.2.1-beta 的[许可](LICENSE)。源码可见，非 OSI 开源许可。**旧版 [v0.2.0-beta](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/tree/v0.2.0-beta) 仍按 MIT 授权**；按 MIT 取得的材料及权利不受影响。
 
-This guide covers v0.2.1-beta. See the [license](LICENSE) for governing terms. Source-available, not OSI open source. The earlier MIT grant remains intact, including for material independently obtained under MIT.
+This guide covers v0.3.0-beta. The [license](LICENSE) is unchanged from v0.2.1-beta. Source-available, not OSI open source. The earlier MIT grant remains intact, including for material independently obtained under MIT.
 
 | 场景 / Scenario | 规则 / Terms |
 |---|---|
@@ -22,6 +22,6 @@ If authorized to inquire publicly, use the form above for version and use catego
 
 ## 引用 / Suggested citation
 
-guanyumi235-stack. *Automotive Customer Data Advisor (ACDA)*, v0.2.1-beta, 2026. https://github.com/guanyumi235-stack/automotive-customer-data-advisor
+guanyumi235-stack. *Automotive Customer Data Advisor (ACDA)*, v0.3.0-beta, 2026. https://github.com/guanyumi235-stack/automotive-customer-data-advisor
 
 建议引用不替代分发时保留版权声明和许可的义务。A citation does not replace required notices.

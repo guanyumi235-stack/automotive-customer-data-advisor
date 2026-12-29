@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.3.0-beta — Business opportunity assessment
+
+- Linked source tables, assets, combinations and operational decisions. Added repeat assessments, 90–180 day pilot design and separate quality and data investments.
+- Updated bilingual onboarding, feedback and licensing inquiries. The [license](LICENSE), historical MIT rights, local profiling algorithms and public market fixture are unchanged.
+- 新增可追溯的组合判断、短期试点与长期建设规划。复评需提供上期报告；不自动保存客户数据。尚未完成大规模企业私有数据验证。
+
 ## v0.2.1-beta — Licensing & Commercial Use Policy Update, 2026-12-29
 
 - Source-available [noncommercial license](LICENSE) and [commercial permission process](COMMERCIAL.md), including enterprise pilots. Distributed noncommercial modifications must include source access on the same terms.

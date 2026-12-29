@@ -1,79 +1,63 @@
 <h1 align="center">Automotive Customer Data Advisor</h1>
-<p align="center"><strong>ACDA · v0.2.1-beta</strong> &nbsp; | &nbsp; Agent Skill &nbsp; | &nbsp; CSV · XLSX &nbsp; | &nbsp; <a href="LICENSE">Source-available</a></p>
+<p align="center"><strong>ACDA · v0.3.0-beta</strong> &nbsp; | &nbsp; Agent Skill &nbsp; | &nbsp; CSV · XLSX &nbsp; | &nbsp; <a href="LICENSE">Source-available</a></p>
 
-> **Before you try this version:** independent noncommercial study is free. Business use, even an internal evaluation or free POC, and commercial use require [prior written authorization](COMMERCIAL.md). Private edits may stay private. If you distribute modifications under the noncommercial license, publish their complete corresponding source under the same terms and retain notices. [v0.2.0-beta remains MIT](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/blob/v0.2.0-beta/LICENSE).
+> **License:** Independent noncommercial personal use, teaching and research are free. Enterprise and commercial use require [prior written authorization](COMMERCIAL.md), including internal tests, free pilots, proofs of concept and deployment, even with public data. [Redistribution terms](#redistribution) · [v0.2.0-beta remains MIT](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/blob/v0.2.0-beta/LICENSE).
 <p align="center"><a href="README.zh-CN.md">简体中文</a> · <a href="#one-minute-case">One-minute case</a> · <a href="#quick-start">Quick start</a> · <a href="docs/privacy.md">Privacy</a></p>
 
-**Before collecting more customer data, find out what you can do with the data you already have.**
+**ACDA helps automotive customer operations, CRM, data product and analytics teams reassess decisions as data and business goals change.**
 
-ACDA helps automotive CRM, analytics and product teams decide what they can measure today, which opportunities are still hypotheses, and what to verify next.
+1. What customer data is usable today, and for which decisions?
+2. Which business opportunities could be tested in **90–180 days**?
+3. Which data improvements or additions would unlock more value over time?
 
-**No coding required to start.** Built in VS Code, ACDA is a skill, not an extension or standalone app. [Try a dictionary in chat](#quick-start) · [Use VS Code](#use-vs-code) · [Check files locally](#run-just-the-local-checks)
+ACDA is an Agent Skill, not an extension or standalone app. [Review a dictionary in chat without code](#quick-start) · [Use VS Code](#use-vs-code) · [Check files locally](#run-just-the-local-checks)
 
 > [!IMPORTANT]
-> **Field validation welcome.** This beta has **not been validated at scale on private enterprise datasets**. Public automotive tests cover product and market checks, not customer outcomes. If you tried it, [share what held up, what failed or what was missing](CONTRIBUTING.md). No private files or customer records, please.
+> **Beta limits:** No large-scale validation on private enterprise datasets. Public product and market tests do not establish customer outcomes. [Validation feedback](CONTRIBUTING.md) is public. Share only authorized, non-identifying summaries of methods, successes or failures. No private files or customer records.
 
 ## One-minute case
 
-> **I'm planning a vehicle launch. We have web activity, CRM leads and ERP deliveries. Both systems store customer phone numbers. What data can we use, which opportunities should we explore first, and what is missing?**
+**Launch decision: which models merit a test-drive pilot before more demo cars are allocated?** A difference between online attention and historical delivery mix could justify a small test. The fictional dictionary below contains no records. It supports a hypothesis, not measured demand, coverage or results.
 
-**Start with CRM to identify channels worth investigating for test-drive demand.** Web activity and ERP deliveries provide separate views of model interest and historical deliveries. None of these tasks requires matching customers by phone.
+### 1. Available assets and their limits
 
-This fictional field dictionary contains no customer records. It illustrates potential uses, not measured coverage or quality.
-
-### 1. What data do we actually have?
-
-| Stage | Fields | What they identify |
+| Source | Fields | Assets and uses |
 |---|---|---|
-| Before inquiry · Web | Session ID, model viewed, time | A session, not a person |
-| Prospect · CRM | Lead ID, CRM customer ID, phone, channel, test-drive model and actual drive time | Leads and drives; one person may have several leads |
-| After sale · ERP | Order ID, ERP customer ID, customer phone, delivered model and delivery time | Orders and deliveries, not current ownership |
+| S01 · Web | Session ID, model viewed, time | B01 · Model attention by session, not individual intent |
+| S02 · CRM | Lead ID, CRM customer ID, phone, channel, test-drive model and actual drive time | B02 · Test-drive activity by lead; one person may have several leads |
+| S03 · ERP | Order ID, ERP customer ID, customer phone, delivered model and delivery time | L01 · Delivery timing; V01 · Purchase history by order, not current ownership or spend |
 
-CRM and ERP IDs are local to each system. Phone fields alone establish neither uniqueness, validity over time nor permission to link. Earlier sessions cannot automatically be assigned to individuals.
+**L** covers lifecycle and timing, **B** behavior and intent, **V** customer and vehicle value. **R** (risk and needs) lacks direct evidence here. A missing match proves neither non-purchase nor cold-lead status. Manufacturer rules define lead stages and signal thresholds.
 
-### 2. What opportunities can we explore?
+**E01 · Operational support** includes local IDs, contact fields and channel. CRM and ERP IDs are independent. Phone fields do not establish uniqueness, continued validity, permission to link or channel consent. This assessment does not attribute sessions to individuals.
 
-- **Plan test-drive events:** look at distinct leads with completed drives by channel. Volume alone does not measure channel efficiency.
-- **Choose content topics:** review sessions by model. Attention does not prove purchase intent.
-- **Find historical benchmarks:** review distinct delivered orders by model. Orders do not count current owners.
+**UC-C01 · B01 + L01 + V01.** Only after confirming exact model, variant and powertrain mappings by date, comparable markets, channels, product ranges and complete periods, compare each model’s share of distinct sessions with its share of distinct delivered orders. Define how multi-model sessions count first. The comparison could reveal attention out of proportion to delivery history. Keep denominators separate; no identity join or conversion rate. Until then, review each source independently.
 
-Verify event definitions, dates, missing values and duplicates first. An unmatched lead is not evidence of a non-buyer or a cold lead.
+### 2. UC01 · Test a change in demo-car allocation
 
-### 3. What should we add first?
+**Exploratory.** Launch operations could use UC-C01 to nominate a model and B02 to check completed drives by channel. No target model or eligible audience is established. While product mappings and demo-car availability remain unverified, the CRM team can independently check whether drive timestamps mean completion.
 
-Fix the gap that matters to the decision. A unified customer history is not a prerequisite for every analysis.
+**90–180 days:** Establish a baseline, agree on cost and waiting-time limits, then pilot at comparable outlets. Record outcomes and compare distinct completed test drives per available demo-car hour over the same observation window against unchanged outlets. Expand only if the agreed target and limits hold; otherwise adjust or stop. Without a valid control, report observations only.
 
-1. **Start with test-drive demand:** confirm that timestamps mark completed drives and check channel attribution. Scheduling also requires outlet, time slot and demo vehicle capacity.
-2. **Compare model mix across browsing and deliveries:** align model versions and periods. Keep session and order distributions separate.
-3. **Invite prospects:** verify contact validity, channel consent and opt-outs. Having a number is not permission to call.
+### 3. Investments for UC01
 
-## What you get
+- **Q01 · Improve existing data.** Data stewards verify dated product mappings, duplicates, missing dates and channel attribution across B01, L01, V01 and B02. Reconcile source totals and isolate ambiguous matches before selecting models.
+- **N01 · Add pilot records.** Outlet teams add drive event IDs, outlet, slot, available vehicle hours, costs, waits and outcomes to support B02. Reconcile events and hours with outlet logs before reallocating cars. Retain pilot results for the next review.
 
-| Your question | What ACDA returns |
-|---|---|
-| What does each row represent? | An inventory of sources, time windows, keys and permitted links. |
-| Which tags can we use? | Standard and newly discovered tags with definitions, coverage and evidence gaps. |
-| Which opportunities are worth testing? | A decision for each action: **Ready**, **Partial**, **Exploratory** or **Unsupported**. |
-| What should we collect next? | The smallest missing set of fields or rules and a check to run before relying on them. |
+## Assessment and reassessment
 
-## How it works
+The default **D1 inventory + D2 opportunity screening** opens with an executive summary, then answers the three questions above. Each opportunity separates potential value, readiness, evidence and channel eligibility. Recommended actions list priorities, owners, timing and acceptance criteria. Appendices trace sources and fields, standard and discovered tags, quality checks and calculations.
 
-```mermaid
-flowchart TD
-  A[Approved data or dictionary] --> B[Check identity and row meaning]
-  B --> C[Review quality and tag coverage]
-  C --> D[Match evidence to a business question]
-  D --> E[Recommend an action and its limits]
-```
+**Optional input: the full, approved previous report.** Without one, the assessment establishes a baseline. Reassessment preserves source, asset, combination, opportunity and Q/N IDs across priority changes, retains retired IDs and assigns fresh ones to additions. Asset IDs are independent of tag codes. Compare changes in quality, newly feasible or blocked decisions, pilot results and next investments.
 
-**Python** measures configured checks locally. **The agent** explains what the evidence supports. **Your team** defines valid identities, lead stages and channel permissions. [Read the method](docs/methodology.md) or [inspect the checks](references/quality.md) (Chinese).
+Before combining evidence, check grain, product, time, population, geography and identity. [Method](docs/methodology.md) · [Six quality checks and tag rules](references/quality.md) (Chinese)
 
 <details>
 <summary>Optional technical check · Li L6 public product data, not customer validation</summary>
 
 [Offline visual report (Chinese)](examples/cn-l6/report.html) · [Testing and changes](CHANGELOG.md)
 
-> Which models should we compare with the Li L6? Can we estimate how many owners might switch?
+> Which models resemble the Li L6? Is there evidence of owner switching?
 
 **Start with the Li L7. Leave the customer count unknown.** In the [18-model public reference](examples/cn-l6/products.csv), excluding the L6 leaves 10 other SUVs. Three share its range-extended powertrain: L7, L8 and L9. Only the L7 also has five seats.
 
@@ -98,7 +82,7 @@ The market CSV is not bundled. [Reproduction steps and public sources](examples/
 
 ## Quick start
 
-**Five-minute demo · No CRM export or external market download needed.** Core instructions are in Chinese. Request an English or Chinese response.
+**No CRM export or market download required.** Core instructions are in Chinese. Responses can be in English or Chinese.
 
 **Chat only, without VS Code or Python:** in an approved chat that accepts documents, attach the text of [SKILL.md](SKILL.md), [quality](references/quality.md), [opportunities](references/launch.md), [report format](references/report.md) and [privacy](docs/privacy.md). Ask: “Follow these five documents for D1 inventory and D2 opportunity screening. Use only the dictionary, run no scripts and answer in English.” Then paste the prompt below. This supplies instructions manually; it does not install a skill or grant access to local files.
 
@@ -108,11 +92,11 @@ The market CSV is not bundled. [Reproduction steps and public sources](examples/
 2. Create an empty `ACDA-demo` folder and open it with **File → Open Folder**. Create `.github/skills/` inside it. Copy the entire extracted folder containing `SKILL.md` there, removing any `-main` suffix. Check for `ACDA-demo/.github/skills/automotive-customer-data-advisor/SKILL.md` with no extra nesting. Keep all supporting directories.
 3. In a new Copilot agent chat in that workspace, type `/`, select `/automotive-customer-data-advisor` and add the prompt below. No Python or script execution is needed for this dictionary review.
 
-  > Use automotive-customer-data-advisor for launch planning. Web has sessions, models and view times. CRM has leads, channels, test-drive models and actual drive times. ERP has orders, delivered models and dates. CRM and ERP both store customer phones and use independent customer IDs. With only this dictionary, what data can we use, which opportunities should we explore first, and what minimum additions would help?
+> Use automotive-customer-data-advisor for D1 + D2. Which models merit a test-drive pilot before demo cars are reallocated? Web: session ID, viewed model, time. CRM: lead ID, channel, test-drive model, actual drive time. ERP: order ID, delivered model, delivery time. CRM and ERP have independent customer IDs and phone fields. Dictionary only. Identify assets, conditions for comparing model mix without linking people, a 90–180 day test and the smallest quality fixes and new data needed. Do not run scripts.
 
 **Verify:** check the loaded skill and references in chat. Compare with the [one-minute case](#one-minute-case): expect an inventory, priority opportunities and minimum data gaps, without invented counts or coverage. Command missing? Check the open folder and nesting, run `Chat: Open Customizations` from the Command Palette, inspect **Skills** and organization settings, then start a fresh chat.
 
-**Use your own scenario:** replace the goal, sources, row meanings, field names and allowed uses. Unknown identity mappings are fine. Omit customer samples. Request D3 validation only after selecting an opportunity and confirming access. Other Agent Skills hosts have their own installation locations; compatibility has not been tested across all hosts.
+**Other scenarios:** replace the goal, sources, row meanings, field names and allowed uses. Mark unknown identity mappings explicitly. Omit customer samples. **D3** validates one selected opportunity only on explicit request after access is confirmed. Other Agent Skills hosts have their own installation locations; compatibility has not been tested across all hosts.
 
 ### Run just the local checks
 
@@ -124,14 +108,18 @@ python -X utf8 scripts/profile.py examples/cn-l6/products.csv --key brand model 
 
 Expect 18 rows, 18 distinct keys and no repeated groups. For Excel only, run `python -m pip install -r requirements.txt` and specify `--sheet` for multi-sheet workbooks. See `python scripts/profile.py --help` for column mapping. The script prints aggregate JSON; the agent interprets it. A dictionary alone supports a feasibility review, not measured quality.
 
-For an approved local workbook, try `python -X utf8 scripts/profile.py "path/to/leads.xlsx" --sheet "Leads" --key "lead_id"`. Replace the path, sheet and candidate key with actual names, not customer values. Run one table at a time. The script provides aggregate checks, not identity matching or a business report. Keep files outside the repository. If requesting AI interpretation, provide only approved non-identifying aggregates, field definitions and your goal.
+For an approved local workbook, try `python -X utf8 scripts/profile.py "path/to/leads.xlsx" --sheet "Leads" --key "lead_id"`. Replace the path, sheet and candidate key with actual names, not customer values. Run one table at a time. Profiling alone cannot match identities, validate combinations or business impact, or produce the assessment. Keep files outside the repository. For AI interpretation, share only approved non-identifying aggregates, field definitions and the business goal.
 
 ## Privacy and limits
 
 > [!IMPORTANT]
 > Local Python execution does not make a hosted AI session private. Start with the public example. Review [data handling](docs/privacy.md) before granting file access.
 
-This preview has been tested on public automotive product and market data, not customer-level manufacturer CRM. It does not predict purchase probability, build contact lists or send campaigns. Permission to analyze data does not grant permission to contact customers.
+This preview has not been validated on customer-level manufacturer CRM. It does not predict purchase probability, build contact lists or send campaigns. Analysis permission does not authorize linkage or outreach. Check contact validity, channel consent and opt-outs separately.
+
+## Redistribution
+
+The [full license](LICENSE) governs. Private noncommercial edits may stay private. Every distributed copy must retain the license and notices under the same terms without added restrictions. Prominently date and describe changes. When distributing modifications, simultaneously publish complete corresponding editable source under the same terms, free without login. Include its public URL and maintain access throughout distribution. If lawful publication is impossible, do not distribute. Customer records are never required. Earlier MIT rights remain intact.
 
 ## Roadmap
 

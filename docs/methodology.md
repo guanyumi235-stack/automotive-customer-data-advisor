@@ -1,5 +1,9 @@
 # Method / 方法
 
+**v0.3.0-beta** — Data → combinations → opportunity hypotheses → decisions → validation → minimum gaps. Prioritize pilots that can return evidence within 90–180 days. Separate improvements to existing data (Q) from new collection (N). Supply an earlier approved report to track changes by stable ID. No automatic storage or outreach.
+
+按[交付模板](../references/report.md)将来源、资产、组合、业务动作与建设需求对应起来。业务价值潜力、准备度、证据置信度与渠道资格分别判断。报告中的资产编号与技术标签分开维护。
+
 **D1 Inventory → D2 Opportunity review → D3 One selected validation.** Readiness describes an action, confidence describes its evidence, and permission determines whether it may be executed. Never convert one into another.
 
 1. 确认身份体系及关联权限、目标与时点、厂家业务规则。没有可用身份时仍可按来源自身粒度盘点。
