@@ -1,5 +1,5 @@
 <h1 align="center">Automotive Customer Data Advisor</h1>
-<p align="center"><strong>ACDA · v0.3.0-beta</strong> &nbsp; | &nbsp; Agent Skill &nbsp; | &nbsp; CSV · XLSX &nbsp; | &nbsp; <a href="LICENSE">Source-available</a></p>
+<p align="center"><strong>ACDA · v0.3.1-beta</strong> &nbsp; | &nbsp; Agent Skill &nbsp; | &nbsp; CSV · XLSX &nbsp; | &nbsp; <a href="LICENSE">Source-available</a></p>
 
 > **License:** Independent noncommercial personal use, teaching and research are free. Enterprise and commercial use require [prior written authorization](COMMERCIAL.md), including internal tests, free pilots, proofs of concept and deployment, even with public data. [Redistribution terms](#redistribution) · [v0.2.0-beta remains MIT](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/blob/v0.2.0-beta/LICENSE).
 <p align="center"><a href="README.zh-CN.md">简体中文</a> · <a href="#one-minute-case">One-minute case</a> · <a href="#quick-start">Quick start</a> · <a href="docs/privacy.md">Privacy</a></p>
@@ -15,7 +15,15 @@ ACDA is an Agent Skill, not an extension or standalone app. [Review a dictionary
 > [!IMPORTANT]
 > **Beta limits:** No large-scale validation on private enterprise datasets. Public product and market tests do not establish customer outcomes. [Validation feedback](CONTRIBUTING.md) is public. Share only authorized, non-identifying summaries of methods, successes or failures. No private files or customer records.
 
+## First prompt
+
+> Assess available customer data, opportunities testable in 90–180 days and longer-term improvements or additions. Goal: [optional]. Sources: [approved fields by system or approved local de-identified files]. Linking rules, permitted uses and cutoff: [unknown is fine]. Also answer: [optional].
+
+The first full report covers the three questions. Part 4 answers only explicit extras not already covered, such as a request for a review meeting agenda. Follow up directly: “What does a minimal UC01 pilot require?” or “Reassess in full with the new inputs and retain previous IDs.”
+
 ## One-minute case
+
+In this excerpt, a **SIG (Signal)** captures the additional judgment enabled by combining assets. A **UC (Use Case)** identifies a decision to change and how to test its value. Signals and use cases can be reused across multiple links; suffixes do not imply a match. A UC may also cite assets directly.
 
 **Launch decision: which models merit a test-drive pilot before more demo cars are allocated?** A difference between online attention and historical delivery mix could justify a small test. The fictional dictionary below contains no records. It supports a hypothesis, not measured demand, coverage or results.
 
@@ -29,13 +37,13 @@ ACDA is an Agent Skill, not an extension or standalone app. [Review a dictionary
 
 **L** covers lifecycle and timing, **B** behavior and intent, **V** customer and vehicle value. **R** (risk and needs) lacks direct evidence here. A missing match proves neither non-purchase nor cold-lead status. Manufacturer rules define lead stages and signal thresholds.
 
-**E01 · Operational support** includes local IDs, contact fields and channel. CRM and ERP IDs are independent. Phone fields do not establish uniqueness, continued validity, permission to link or channel consent. This assessment does not attribute sessions to individuals.
+**E · Operational support** separates master data from execution conditions. E01 customer data consists of independent IDs and phone fields in S02 and S03. E02 has model fields across sources but no confirmed mapping. E03 dealer master data is missing. S02 acquisition channel (E05) does not establish consent (E04). Shared phone fields do not establish uniqueness, continued validity or permission to link. Sessions are not attributed to individuals.
 
-**UC-C01 · B01 + L01 + V01.** Only after confirming exact model, variant and powertrain mappings by date, comparable markets, channels, product ranges and complete periods, compare each model’s share of distinct sessions with its share of distinct delivered orders. Define how multi-model sessions count first. The comparison could reveal attention out of proportion to delivery history. Keep denominators separate; no identity join or conversion rate. Until then, review each source independently.
+**SIG01 · Attention versus delivery mix (B01 + L01 + V01).** Only after confirming exact model, variant and powertrain mappings by date, comparable markets, channels, product ranges and complete periods, compare each model’s share of distinct sessions with its share of distinct delivered orders. Define how multi-model sessions count first. The comparison could reveal attention out of proportion to delivery history. Keep denominators separate; no identity join or conversion rate. Until then, review each source independently.
 
 ### 2. UC01 · Test a change in demo-car allocation
 
-**Exploratory.** Launch operations could use UC-C01 to nominate a model and B02 to check completed drives by channel. No target model or eligible audience is established. While product mappings and demo-car availability remain unverified, the CRM team can independently check whether drive timestamps mean completion.
+**🟠 Exploratory.** Launch operations could use SIG01 to nominate a model and B02 to check completed drives by channel. No target model or eligible audience is established. While product mappings and demo-car availability remain unverified, the CRM team can independently check whether drive timestamps mean completion.
 
 **90–180 days:** Establish a baseline, agree on cost and waiting-time limits, then pilot at comparable outlets. Record outcomes and compare distinct completed test drives per available demo-car hour over the same observation window against unchanged outlets. Expand only if the agreed target and limits hold; otherwise adjust or stop. Without a valid control, report observations only.
 
@@ -45,6 +53,8 @@ ACDA is an Agent Skill, not an extension or standalone app. [Review a dictionary
 - **N01 · Add pilot records.** Outlet teams add drive event IDs, outlet, slot, available vehicle hours, costs, waits and outcomes to support B02. Reconcile events and hours with outlet logs before reallocating cars. Retain pilot results for the next review.
 
 ## Assessment and reassessment
+
+Readiness: 🟢 Ready · 🟡 Partial · 🟠 Exploratory · 🔴 Unsupported. Map legacy combinations and E codes by meaning, retaining the crosswalk rather than matching suffixes.
 
 The default **D1 inventory + D2 opportunity screening** opens with an executive summary, then answers the three questions above. Each opportunity separates potential value, readiness, evidence and channel eligibility. Recommended actions list priorities, owners, timing and acceptance criteria. Appendices trace sources and fields, standard and discovered tags, quality checks and calculations.
 

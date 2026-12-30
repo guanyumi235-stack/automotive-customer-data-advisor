@@ -12,6 +12,7 @@ body:
     attributes:
       label: 版本 / Version
       options:
+        - v0.3.1-beta
         - v0.3.0-beta
         - v0.2.1-beta
         - Other / 其他

@@ -1,6 +1,8 @@
 # Method / 方法
 
-**v0.3.0-beta** — Data → combinations → opportunity hypotheses → decisions → validation → minimum gaps. Prioritize pilots that can return evidence within 90–180 days. Separate improvements to existing data (Q) from new collection (N). Supply an earlier approved report to track changes by stable ID. No automatic storage or outreach.
+**v0.3.1-beta** — Assets → signals (SIG) → use cases (UC) → decisions → validation → minimum gaps. Prioritize pilots that can return evidence within 90–180 days. Separate improvements to existing data (Q) from new collection (N). Supply an earlier approved report to track changes by stable ID. No automatic storage or outreach.
+
+SIG 记录组合后新增的业务判断；UC 记录据此可改变的决策、动作和验收指标。两者可多对多，单项资产直接支持决策时无需 SIG。E01–E03 分别为客户、车型与经销商或直营网点主数据，E04–E08 为运营条件。旧版编号按含义保留映射。完整报告按三问组织，Part 4 仅答明确且未覆盖的补充问题，后续按需追问。
 
 按[交付模板](../references/report.md)将来源、资产、组合、业务动作与建设需求对应起来。业务价值潜力、准备度、证据置信度与渠道资格分别判断。报告中的资产编号与技术标签分开维护。
 
