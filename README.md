@@ -21,6 +21,8 @@ ACDA is an Agent Skill, not an extension or standalone app. [Review a dictionary
 
 The first full report covers the three questions. Part 4 answers only explicit extras not already covered, such as a request for a review meeting agenda. Follow up directly: “What does a minimal UC01 pilot require?” or “Reassess in full with the new inputs and retain previous IDs.”
 
+You can also ask without uploading data: “How does lead origin differ from the source of a customer attribute in E05?” “Does a dealer-administered customer subsidy count under E06?” “Compare E07 and E08 using a trade-in campaign.”
+
 ## One-minute case
 
 In this excerpt:

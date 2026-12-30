@@ -3,6 +3,7 @@
 ## v0.3.1-beta — Report consistency and guided assessment (unreleased)
 
 - Separate customer, vehicle model and dealer/outlet master data from execution conditions under E. Require source tracing and explicit gaps.
+- Answer E01–E08 questions on demand without requiring data. Distinguish lead and attribute sources, customer offers versus dealer incentives, and task closure versus effectiveness.
 - Replace UC-C combinations with reusable SIG judgments, distinct from UC decisions and measurable outcomes. Crosswalk legacy IDs by meaning.
 - Fix full-report sections, four readiness labels and evidence checks. Reserve Part 4 for explicit unanswered extras; answer follow-ups directly.
 - Add bilingual first prompts and update the dictionary example. No license or profiling changes.
