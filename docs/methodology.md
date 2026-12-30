@@ -8,6 +8,10 @@ SIG 说明组合不同数据资产可以判断什么；UC 说明利用已有数�
 
 **D1 Inventory → D2 Opportunity review → D3 One selected validation.** Readiness describes an action, confidence describes its evidence, and permission determines whether it may be executed. Never convert one into another.
 
+E05 区分线索来源、客户信息来源、执行渠道与承接资源。E06 仅涵盖客户销售政策及其他营销权益，排除经销商销售政策与返利。E07 运营行动和闭环管理追踪任务及结果回传；E08 成本及效果评估引用这些结果，结合投入、基准或对照判断表现。结案、目标达成和增量效果分别判断。
+
+E05 separates lead origin, customer information sources, execution channels and capacity. E06 covers customer-facing sales offers and benefits only, excluding dealer incentives and rebates. E07 tracks actions, outcome reporting and task closure. E08 reuses those outcomes to assess costs and performance. Closing a task does not establish success or incremental impact.
+
 1. 确认身份体系及关联权限、目标与时点、厂家业务规则。没有可用身份时仍可按来源自身粒度盘点。
 2. 按[质量规则](../references/quality.md)检查完整性、唯一性、有效性、一致性、可关联性、时效性。脚本仅执行已配置的检查，未测不等于通过。
 3. 区分标准与发现标签，注明事实、派生或假设。覆盖率要有分母；置信度取决于证据，不是预测概率。
