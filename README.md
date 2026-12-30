@@ -23,7 +23,12 @@ The first full report covers the three questions. Part 4 answers only explicit e
 
 ## One-minute case
 
-In this excerpt, a **SIG (Signal)** captures the additional judgment enabled by combining assets. A **UC (Use Case)** identifies a decision to change and how to test its value. Signals and use cases can be reused across multiple links; suffixes do not imply a match. A UC may also cite assets directly.
+In this excerpt:
+
+- **SIG (Signal):** What can we assess by combining different data assets?
+- **UC (Use Case):** What business decisions can we make using existing assets or combined signals?
+
+Signals and use cases can be reused across multiple links; suffixes do not imply a match. A UC may also cite assets directly.
 
 **Launch decision: which models merit a test-drive pilot before more demo cars are allocated?** A difference between online attention and historical delivery mix could justify a small test. The fictional dictionary below contains no records. It supports a hypothesis, not measured demand, coverage or results.
 
