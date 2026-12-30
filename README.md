@@ -4,6 +4,8 @@
 > **License:** Independent noncommercial personal use, teaching and research are free. Enterprise and commercial use require [prior written authorization](COMMERCIAL.md), including internal tests, free pilots, proofs of concept and deployment, even with public data. [Redistribution terms](#redistribution) · [v0.2.0-beta remains MIT](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/blob/v0.2.0-beta/LICENSE).
 <p align="center"><a href="README.zh-CN.md">简体中文</a> · <a href="#one-minute-case">One-minute case</a> · <a href="#quick-start">Quick start</a> · <a href="docs/privacy.md">Privacy</a></p>
 
+**[Download v0.3.1-beta (ZIP)](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/releases/download/v0.3.1-beta/automotive-customer-data-advisor-v0.3.1-beta.zip)** · [Installation steps](#use-vs-code) · [Release notes and previous versions](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/releases)
+
 **ACDA helps automotive customer operations, CRM, data product and analytics teams reassess decisions as data and business goals change.**
 
 1. What customer data is usable today, and for which decisions?
@@ -105,9 +107,11 @@ The market CSV is not bundled. [Reproduction steps and public sources](examples/
 
 ### Use VS Code
 
-1. Use VS Code with [Agent Skills](https://code.visualstudio.com/docs/agent-customization/agent-skills) and access to GitHub Copilot Chat. On the [repository page](https://github.com/guanyumi235-stack/automotive-customer-data-advisor), select **Code → Download ZIP** and extract it. Git is not required.
-2. Create an empty `ACDA-demo` folder and open it with **File → Open Folder**. Create `.github/skills/` inside it. Copy the entire extracted folder containing `SKILL.md` there, removing any `-main` suffix. Check for `ACDA-demo/.github/skills/automotive-customer-data-advisor/SKILL.md` with no extra nesting. Keep all supporting directories.
+1. Use VS Code with [Agent Skills](https://code.visualstudio.com/docs/agent-customization/agent-skills) and access to GitHub Copilot Chat. We recommend the [v0.3.1-beta release ZIP](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/releases/download/v0.3.1-beta/automotive-customer-data-advisor-v0.3.1-beta.zip). Git is not required.
+2. Create an empty `ACDA-demo` folder and open it with **File → Open Folder**. Create `.github/skills/` inside it and extract the release ZIP directly there. Keep the folder name and all subdirectories. Check for `ACDA-demo/.github/skills/automotive-customer-data-advisor/SKILL.md` with no extra nesting.
 3. In a new Copilot agent chat in that workspace, type `/`, select `/automotive-customer-data-advisor` and add the prompt below. No Python or script execution is needed for this dictionary review.
+
+**For development builds only**, select **Code → Download ZIP** on the [repository page](https://github.com/guanyumi235-stack/automotive-customer-data-advisor). This downloads the selected branch and may include unreleased changes. Rename the extracted folder directly containing `SKILL.md` to `automotive-customer-data-advisor` and copy the whole folder into `.github/skills/`.
 
 > Use automotive-customer-data-advisor for D1 + D2. Which models merit a test-drive pilot before demo cars are reallocated? Web: session ID, viewed model, time. CRM: lead ID, channel, test-drive model, actual drive time. ERP: order ID, delivered model, delivery time. CRM and ERP have independent customer IDs and phone fields. Dictionary only. Identify assets, conditions for comparing model mix without linking people, a 90–180 day test and the smallest quality fixes and new data needed. Do not run scripts.
 

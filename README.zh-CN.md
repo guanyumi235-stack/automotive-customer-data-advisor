@@ -4,6 +4,8 @@
 > **许可：** 独立的个人非商业使用、非商业教学与研究免费。企业使用及商业使用均需[事先书面授权](COMMERCIAL.md)，包括内部评估、测试、免费试点、概念验证及部署，即使仅使用公开数据也不例外。[分发条件](#分发条件) · [v0.2.0-beta 仍适用 MIT](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/blob/v0.2.0-beta/LICENSE)。
 <p align="center"><a href="README.md">English</a> · <a href="#一分钟案例">一分钟案例</a> · <a href="#快速开始">快速开始</a> · <a href="docs/privacy.md">隐私说明</a></p>
 
+**[下载 v0.3.1-beta 安装包（ZIP）](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/releases/download/v0.3.1-beta/automotive-customer-data-advisor-v0.3.1-beta.zip)** · [安装步骤](#使用-vs-code) · [版本说明及历史版本](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/releases)
+
 **ACDA 帮助汽车企业的客户运营、CRM、数据产品与分析团队，随数据资产和业务目标变化，定期评估客户数据能支持哪些决策。**
 
 1. 现在拥有哪些可用的客户数据？
@@ -105,9 +107,11 @@ ACDA 是 Agent Skill，非独立应用或 VS Code 插件。[免代码对话评�
 
 ### 使用 VS Code
 
-1. 准备支持 [Agent Skills](https://code.visualstudio.com/docs/agent-customization/agent-skills) 的 VS Code 和可用的 GitHub Copilot Chat 账号。打开[项目主页](https://github.com/guanyumi235-stack/automotive-customer-data-advisor)，选 **Code → Download ZIP** 并解压。无需安装 Git。
-2. 新建空文件夹 `ACDA-demo`，用 **文件 → 打开文件夹** 打开它。在其中创建 `.github/skills/`。找到解压后直接包含 `SKILL.md` 的文件夹，去掉 `-main` 等后缀，将整个文件夹复制到这里。最终路径应为 `ACDA-demo/.github/skills/automotive-customer-data-advisor/SKILL.md`。保留配套子目录。
+1. 准备支持 [Agent Skills](https://code.visualstudio.com/docs/agent-customization/agent-skills) 的 VS Code 和可用的 GitHub Copilot Chat 账号。推荐[下载 v0.3.1-beta 安装包（ZIP）](https://github.com/guanyumi235-stack/automotive-customer-data-advisor/releases/download/v0.3.1-beta/automotive-customer-data-advisor-v0.3.1-beta.zip)，无需安装 Git。
+2. 新建空文件夹 `ACDA-demo`，用 **文件 → 打开文件夹** 打开它。在其中创建 `.github/skills/`，将安装包直接解压到该目录。保留包内目录名和所有子目录，无需改名。确认路径为 `ACDA-demo/.github/skills/automotive-customer-data-advisor/SKILL.md`，避免多嵌套一层。
 3. 在这个工作区新建 Copilot Agent 对话，输入 `/`，选择 `/automotive-customer-data-advisor`，再附上下面的问题。仅试用字段字典不需要 Python，也不需要执行脚本。
+
+**仅在需要开发版时**，从[项目主页](https://github.com/guanyumi235-stack/automotive-customer-data-advisor)选择 **Code → Download ZIP**。这是当前分支的源码，可能包含未发布的改动。解压后将直接包含 `SKILL.md` 的文件夹改名为 `automotive-customer-data-advisor`，再将整个文件夹复制到 `.github/skills/`。
 
 > 使用 automotive-customer-data-advisor 执行 D1 + D2。调配试驾车前，哪些车型值得先做试点？网站有会话 ID、浏览车型和时间；CRM 有线索 ID、来源渠道、试驾车型和实际试驾时间；ERP 有订单 ID、交付车型和时间。CRM 与 ERP 都有客户电话，各自使用独立的客户 ID。仅根据字典盘点资产，说明不关联个人时比较车型构成的前提、90–180 天验证方案，以及最少要改善和新增哪些数据。不执行脚本。
 
